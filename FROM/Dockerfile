@@ -1,3 +1,3 @@
 FROM ubuntu:22.04
-RUN yum update -y
+RUN apt-get update -y
 CMD ["/bin/bash"]
